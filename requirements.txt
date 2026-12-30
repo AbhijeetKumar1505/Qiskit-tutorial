@@ -1,0 +1,11 @@
+ipykernel
+jupyter
+matplotlib
+numpy
+docplex
+qiskit
+qiskit-aer
+qiskit-addon-opt-mapper
+qiskit-ibm-runtime
+rustworkx
+scipy
